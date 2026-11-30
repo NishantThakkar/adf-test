@@ -1,0 +1,16 @@
+{
+	"name": "temp-test-nishant-df",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d1798d88-e67b-4ba6-ad60-270e2c830fc9",
+		"tenantId": "65721995-a792-443d-8816-4599d2ef99f7"
+	}
+}
