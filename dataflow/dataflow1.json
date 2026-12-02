@@ -16,6 +16,9 @@
 			"transformations": [
 				{
 					"name": "window1"
+				},
+				{
+					"name": "split1"
 				}
 			],
 			"scriptLines": [
@@ -32,7 +35,9 @@
 				"     ignoreNoFilesFound: false) ~> source1",
 				"source1 window(over(Name),",
 				"     asc(Id, true),",
-				"     rowNum = rowNumber()) ~> window1"
+				"     rowNum = rowNumber()) ~> window1",
+				"window1 split(rowNum==1,",
+				"     disjoint: false) ~> split1@(stream1, stream2)"
 			]
 		}
 	}
