@@ -42,7 +42,7 @@
 				"window1 split(rowNum==1,",
 				"     rowNum>1,",
 				"     disjoint: false) ~> split1@(stream1, stream2)",
-				"source1 split(!isNull(Name) && trim(Name) != '' && !isNull(Salary) && toDecimal(Salary)  > 0 && !isNull(Id) && regexMatch(toString(Id), '^[0-9]+$') && toInteger(Id) > 0,",
+				"source1 split(!isNull(Name) && trim(Name) != '' && !isNull(Salary) && Salary  > 0 && !isNull(Id) && Id > 0,",
 				"     disjoint: false) ~> validation@(validrows, invalidrows)"
 			]
 		}
