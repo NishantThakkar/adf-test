@@ -37,6 +37,7 @@
 				"     asc(Id, true),",
 				"     rowNum = rowNumber()) ~> window1",
 				"window1 split(rowNum==1,",
+				"     rowNum>1,",
 				"     disjoint: false) ~> split1@(stream1, stream2)"
 			]
 		}
